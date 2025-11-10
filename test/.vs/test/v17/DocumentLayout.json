@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\src\\components\\hero.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:src\\components\\hero.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\src\\components\\hero.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:src\\components\\hero.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|c:\\users\\kritika saxena\\projects\\test\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F96AFF03-FE18-426B-A6C6-A0DA72A37490}|test.esproj|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\vite.config.js",
+              "RelativeDocumentMoniker": "vite.config.js",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\vite.config.js",
+              "RelativeToolTip": "vite.config.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-16T16:31:43.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-16T16:22:39.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hero.jsx",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\components\\Hero.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Hero.jsx",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\components\\Hero.jsx",
+              "RelativeToolTip": "src\\components\\Hero.jsx",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAoAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-09-16T16:19:42.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hero.css",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\components\\Hero.css",
+              "RelativeDocumentMoniker": "src\\components\\Hero.css",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\components\\Hero.css",
+              "RelativeToolTip": "src\\components\\Hero.css",
+              "ViewState": "AQIAABYAAAAAAAAAAAAqwBsAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-16T16:18:48.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\main.jsx",
+              "RelativeDocumentMoniker": "src\\main.jsx",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\main.jsx",
+              "RelativeToolTip": "src\\main.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-09-15T19:27:39.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\App.jsx",
+              "RelativeDocumentMoniker": "src\\App.jsx",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\src\\App.jsx",
+              "RelativeToolTip": "src\\App.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-09-15T19:02:39.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "C:\\Users\\KRITIKA SAXENA\\projects\\test\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-15T19:02:35.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

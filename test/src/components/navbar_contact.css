@@ -1,0 +1,104 @@
+
+.navbar {
+    position: sticky;
+    background-color: #fff;
+    text-decoration: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px 0 rgba(0,0,0,0.06); /* shadow */
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 1rem;
+    padding-right: 1.5rem;
+    padding-top: 0rem;
+    padding-bottom: 0rem;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #2f4f4f;
+}
+
+.nav-links-contact,
+.nav-links-social {
+    display: none;
+    color: #000;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;;
+    
+    
+}
+
+@media (min-width: 768px) {
+    .nav-links-contact,
+    .nav-links-social {
+        display: flex;
+        gap: 2rem; /* equivalent to space-x-8 */
+    }
+}
+
+.nav-links-contact li,
+.nav-links-social li {
+    position: relative;
+    font-size: 1rem; /* text-lg */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: none;/* shadow-lg */
+    cursor: pointer;
+    gap: 0.5rem; 
+}
+
+.nav-links-contact li a {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    transition: transform 0.3s;
+    text-decoration: none !important;
+    color: #000 !important; /* black text */
+}
+
+.nav-links-contact li a:hover{
+    transform: scale(1.10);
+
+}
+
+.nav-links-social li:hover  {
+    transform: scale(1.10);
+}
+
+.nav-links-social li {
+    transition: transform 0.3s;
+}
+.nav-links-social li a {
+    color: #000 !important; /* black text */
+}
+.nav-links-social li span{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100%;
+    margin-top: 0.5rem;
+    color: #000;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+    z-index: 100;
+}
+
+.nav-links-contact li:hover span,
+.nav-links-social li:hover span,
+.nav-links-social li:focus span {
+    opacity: 1;
+    pointer-events: auto;
+}

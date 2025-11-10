@@ -1,0 +1,94 @@
+/* Container for the login section only */
+.loginWrapper {
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    height: calc(110vh - 10px); /* adjust based on Navbar+Hero height */
+}
+
+.loginDialog{
+    border: 2px solid black; /* border-color alone won’t show anything */
+    height: 65vh;
+    width: 800px; /* optional */
+    margin-top: 0;
+    align-items: center;      /* vertical alignment of children */
+    justify-content: center; 
+}
+
+.logininform{
+    margin: auto; /* center the form within the dialog */
+    width: 60%; /* optional, adjust as needed */
+    text-align: center;
+    height: 100px;
+}
+
+.SignUp_Header{
+     display: flex;
+     height: 60px;
+     width: 800px;
+     text-align: center;
+     justify-content: center;
+}
+
+.SignUp_Footer h4{
+    display: flex;
+    width: 800px;
+    height: 40px;
+    margin-bottom: 2px;
+    margin-top: 2px;
+    justify-content: center;
+}
+
+h4 button{
+    border: None;
+    background-color: transparent;
+    cursor: pointer;
+    width: 35px;
+    height: 20px;
+    margin-left: 4px;
+}
+
+.SignUpFrom{
+    justify-content:space-between;
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    height: 350px;
+    gap: 10px;
+}
+
+.SignUpFrom input{
+    height: 30px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 10px;
+}
+
+.SignUpFrom button{
+    height: 35px;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.divider{
+    width: 2px;
+    height: 300px;
+    background-color: black;
+    transform: translateY(-330px);
+    margin-left: 50%;
+}
+
+.SignUp_social{
+    border: 2px solid black; /* border-color alone won’t show anything */
+    height: 20px;
+    width: 100px; /* optional */
+    margin-top: 0;
+    align-items: right;      /* vertical alignment of children */
+    justify-content: right;
+}
